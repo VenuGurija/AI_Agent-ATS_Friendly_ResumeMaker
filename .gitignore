@@ -1,0 +1,7 @@
+__pycache__/
+node_modules/
+.env
+tmp/
+*.pyc
+.vscode/
+.DS_Store
